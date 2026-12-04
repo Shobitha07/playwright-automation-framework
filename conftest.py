@@ -16,6 +16,8 @@ def login_page(page) -> LoginPage:
 def logged_in_inventory(page, login_page) -> InventoryPage:
     """Logs in as the standard user and returns the inventory page."""
     login_page.login(**STANDARD_USER)
+    # Wait for the inventory page to load before any test reads it.
+    page.wait_for_url("**/inventory.html")
     return InventoryPage(page)
 
 
