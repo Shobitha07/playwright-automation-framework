@@ -41,3 +41,5 @@ Open `reports/report.html` for the results. To inspect a failure, run
 
 ## Possible next steps
 Checkout-flow tests, data-driven tests from a CSV file, cross-browser runs, and parallel execution with `pytest-xdist`.
+![Playwright Tests]
+(https://github.com/Shobitha07/playwright-automation-framework/actions/workflows/playwright.yml/badge.svg)
