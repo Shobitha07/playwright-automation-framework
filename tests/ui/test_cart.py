@@ -22,7 +22,7 @@ def test_cart_shows_added_items(logged_in_inventory, cart_page):
     logged_in_inventory.add_to_cart(BACKPACK)
     logged_in_inventory.add_to_cart(BIKE_LIGHT)
     logged_in_inventory.open_cart()
-    assert cart_page.item_count() == 2
+    cart_page.expect_item_count(2)
     assert "Sauce Labs Backpack" in cart_page.item_names()
 
 
