@@ -16,6 +16,8 @@ class InventoryPage(BasePage):
         self.page.locator(f'[data-test="add-to-cart-{product_slug}"]').wait_for()
 
     def item_count(self) -> int:
+        # Wait for the first product to render; count() alone does not wait.
+        self.page.locator(self.ITEMS).first.wait_for()
         return self.page.locator(self.ITEMS).count()
 
     def cart_badge_count(self) -> int:
